@@ -63,9 +63,7 @@
         "projectId": "3dbd3f76-2e05-40fa-a410-b2d46a260c08"
       }
     },
-    "runtimeVersion": {
-      "policy": "fingerprint"
-    },
+    "runtimeVersion": "widget-1",
     "updates": {
       "url": "https://u.expo.dev/3dbd3f76-2e05-40fa-a410-b2d46a260c08",
       "checkAutomatically": "ON_LOAD",
