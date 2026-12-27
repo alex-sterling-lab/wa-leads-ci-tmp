@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Лиды WA",
+    "slug": "wa-leads",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "company.sterling.waleads",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "LSApplicationQueriesSchemes": [
+          "tg",
+          "whatsapp",
+          "whatsapp-smb"
+        ]
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "mode": "production"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FBF7F1",
+          "image": "./assets/icon.png",
+          "imageWidth": 160
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "bundleIdentifier": "company.sterling.waleads.widgets",
+          "groupIdentifier": "group.company.sterling.waleads",
+          "widgets": [
+            {
+              "name": "QueueWidget",
+              "displayName": "Очередь лидов",
+              "description": "Сколько ждут ответа и сколько горячих",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "accessoryRectangular"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "owner": "karpanovs-team",
+    "scheme": "waleads",
+    "extra": {
+      "eas": {
+        "projectId": "3dbd3f76-2e05-40fa-a410-b2d46a260c08"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/3dbd3f76-2e05-40fa-a410-b2d46a260c08",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+credentials/
+credentials.json
+*.p12
+*.p8
+*.mobileprovision
+*.ipa
+*.enc
+.expo/

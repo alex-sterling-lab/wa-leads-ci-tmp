@@ -1,0 +1,23 @@
+{
+  "name": "wa-leads",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@expo/ui": "~57.0.26",
+    "expo": "~57.0.33",
+    "expo-haptics": "~57.0.3",
+    "expo-notifications": "~57.0.25",
+    "expo-secure-store": "~57.0.4",
+    "expo-splash-screen": "~57.0.11",
+    "expo-status-bar": "~57.0.1",
+    "expo-updates": "~57.0.28",
+    "expo-widgets": "~57.0.28",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-webview": "13.16.1"
+  },
+  "scripts": {
+    "ota": "eas update --channel testflight --environment production --message"
+  }
+}
